@@ -1,0 +1,775 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eaeded;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    cursor:pointer;
+    background:transparent;
+}
+.navbar{
+    background:#131921;
+    height:60px;
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    color:#fff;
+}
+
+.logo img{
+    width:110px;
+}
+
+.border{
+    border:1px solid transparent;
+    padding:8px;
+    cursor:pointer;
+}
+
+.border:hover{
+    border:1px solid #fff;
+}
+
+.small-text{
+    font-size:12px;
+    color:#cccccc;
+}
+
+.bold{
+    font-size:14px;
+    font-weight:bold;
+}
+
+.location{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+
+/* ===========================
+   SEARCH BAR
+=========================== */
+
+.search{
+    width:55%;
+    height:40px;
+    display:flex;
+}
+
+.search select{
+    width:60px;
+    border:none;
+    outline:none;
+    background:#f3f3f3;
+    text-align:center;
+    border-radius:5px 0 0 5px;
+}
+
+.search input{
+    flex:1;
+    border:none;
+    outline:none;
+    padding-left:12px;
+    font-size:16px;
+}
+
+.search button{
+    width:50px;
+    border:none;
+    background:#febd69;
+    border-radius:0 5px 5px 0;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.search button:hover{
+    background:#f3a847;
+}
+
+.cart{
+    font-size:18px;
+    font-weight:bold;
+}
+
+.cart i{
+    font-size:24px;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+nav{
+    background:#232f3e;
+    display:flex;
+    align-items:center;
+    gap:25px;
+    padding:10px 20px;
+    position:sticky;
+    top:60px;
+    z-index:999;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-size:14px;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.menu{
+    color:#fff;
+    font-weight:bold;
+}
+
+/* ===========================
+   TODAY'S DEAL STRIP
+=========================== */
+
+.deal-strip{
+    background:#37475a;
+    color:#fff;
+    padding:12px;
+    text-align:center;
+    font-weight:bold;
+    overflow:hidden;
+    white-space:nowrap;
+}
+
+/* ===========================
+   HERO SLIDER
+=========================== */
+
+.slider{
+    width:100%;
+    height:400px;
+    overflow:hidden;
+    position:relative;
+}
+
+.slides{
+    width:300%;
+    display:flex;
+    animation:slide 15s infinite;
+}
+
+.slides img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+@keyframes slide{
+
+    0%{
+        transform:translateX(0%);
+    }
+
+    30%{
+        transform:translateX(0%);
+    }
+
+    35%{
+        transform:translateX(-33.333%);
+    }
+
+    65%{
+        transform:translateX(-33.333%);
+    }
+
+    70%{
+        transform:translateX(-66.666%);
+    }
+
+    95%{
+        transform:translateX(-66.666%);
+    }
+
+    100%{
+        transform:translateX(0%);
+    }
+
+}
+
+/* ===========================
+   PRIME BANNER
+=========================== */
+
+.prime{
+    background:linear-gradient(90deg,#00a8e1,#0073bb);
+    color:#fff;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.prime h2{
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.prime p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.prime button{
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ffd814;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:16px;
+}
+
+.prime button:hover{
+    background:#f7ca00;
+}
+
+/* ===========================
+   SHOP SECTION
+=========================== */
+
+.shop{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.box{
+    background:#fff;
+    padding:20px;
+    border-radius:8px;
+    transition:.3s;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+.box:hover{
+    transform:translateY(-8px);
+}
+
+.box img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    margin:15px 0;
+}
+
+.box a{
+    color:#007185;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.box a:hover{
+    color:#c7511f;
+}
+/* ======================================
+   PRODUCTS SECTION
+====================================== */
+
+.products{
+    padding:40px 30px;
+}
+
+.products h1{
+    margin-bottom:30px;
+    font-size:32px;
+    color:#222;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+}
+
+.product{
+    background:#fff;
+    border-radius:10px;
+    padding:18px;
+    position:relative;
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.product:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.product img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    margin-bottom:15px;
+}
+
+.discount{
+    position:absolute;
+    top:15px;
+    left:15px;
+    background:#cc0c39;
+    color:#fff;
+    padding:5px 10px;
+    border-radius:4px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.product h3{
+    margin-bottom:10px;
+    color:#111;
+}
+
+.rating{
+    color:#ffa41c;
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.price{
+    color:#B12704;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.product del{
+    color:#555;
+    margin-left:10px;
+}
+
+.product button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:25px;
+    background:#ffd814;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:15px;
+    transition:.3s;
+}
+
+.product button:hover{
+    background:#f7ca00;
+}
+
+/* ======================================
+   FOOTER
+====================================== */
+
+footer{
+    margin-top:40px;
+}
+
+.back{
+    background:#37475a;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.back:hover{
+    background:#485769;
+}
+
+.footer-links{
+    background:#232f3e;
+    color:#fff;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:40px;
+    padding:50px;
+}
+
+.footer-links h3{
+    margin-bottom:18px;
+}
+
+.footer-links a{
+    display:block;
+    color:#ddd;
+    text-decoration:none;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.footer-links a:hover{
+    text-decoration:underline;
+}
+
+.copyright{
+    background:#131921;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    font-size:14px;
+}
+
+/* ======================================
+   SCROLLBAR
+====================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#888;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#555;
+}
+
+/* ===========================
+ACCOUNT DROPDOWN
+=========================== */
+
+.signin{
+    position:relative;
+}
+
+.dropdown{
+
+    position:absolute;
+
+    top:55px;
+
+    left:0;
+
+    width:220px;
+
+    background:white;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+    display:none;
+
+    border-radius:8px;
+
+    overflow:hidden;
+
+}
+
+.dropdown a{
+
+    display:block;
+
+    padding:12px;
+
+    text-decoration:none;
+
+    color:#333;
+
+}
+
+.dropdown a:hover{
+
+    background:#f3f3f3;
+
+}
+
+.signin:hover .dropdown{
+
+    display:block;
+
+}
+
+/* ===========================
+BEST SELLERS
+=========================== */
+
+.best-sellers{
+
+    margin:40px;
+
+    background:white;
+
+    padding:25px;
+
+}
+
+.best-sellers h2{
+
+    margin-bottom:20px;
+
+}
+
+.seller-row{
+
+    display:flex;
+
+    overflow-x:auto;
+
+    gap:20px;
+
+    scroll-behavior:smooth;
+
+}
+
+.seller-card{
+
+    min-width:220px;
+
+    text-align:center;
+
+}
+
+.seller-card img{
+
+    width:170px;
+
+    height:170px;
+
+    object-fit:contain;
+
+}
+
+.seller-card p{
+
+    margin-top:10px;
+
+}
+
+.seller-card span{
+
+    color:#B12704;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+BACK TO TOP BUTTON
+=========================== */
+
+.top-btn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:55px;
+
+    height:55px;
+
+    background:#131921;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:22px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.top-btn:hover{
+
+    background:#ff9900;
+
+}
+
+/* ===========================
+HORIZONTAL SCROLLBAR
+=========================== */
+
+.seller-row::-webkit-scrollbar{
+
+    height:8px;
+
+}
+
+.seller-row::-webkit-scrollbar-thumb{
+
+    background:#999;
+
+    border-radius:10px;
+
+}
+
+/* ======================================
+   RESPONSIVE
+====================================== */
+
+@media (max-width:1200px){
+
+.search{
+    width:45%;
+}
+
+.product-grid{
+    grid-template-columns:repeat(3,1fr);
+}
+
+}
+
+@media (max-width:992px){
+
+.navbar{
+    flex-wrap:wrap;
+    height:auto;
+    padding:15px;
+    gap:15px;
+}
+
+.search{
+    width:100%;
+}
+
+nav{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.slider{
+    height:300px;
+}
+
+.slides img{
+    height:300px;
+}
+
+.product-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.footer-links{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media (max-width:768px){
+
+.logo img{
+    width:90px;
+}
+
+.prime h2{
+    font-size:28px;
+}
+
+.prime p{
+    font-size:16px;
+}
+
+.products h1{
+    font-size:28px;
+}
+
+.box img{
+    height:200px;
+}
+
+.slider{
+    height:220px;
+}
+
+.slides img{
+    height:220px;
+}
+
+}
+
+@media (max-width:576px){
+
+.navbar{
+    justify-content:center;
+}
+
+.address,
+.signin,
+.returns{
+    display:none;
+}
+
+nav{
+    font-size:13px;
+    padding:10px;
+}
+
+.deal-strip{
+    font-size:14px;
+}
+
+.shop{
+    grid-template-columns:1fr;
+}
+
+.product-grid{
+    grid-template-columns:1fr;
+}
+
+.footer-links{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.slider{
+    height:180px;
+}
+
+.slides img{
+    height:180px;
+}
+
+.prime{
+    padding:25px;
+}
+
+.prime h2{
+    font-size:24px;
+}
+
+.prime p{
+    font-size:15px;
+}
+
+}
+
+/* ======================================
+   END OF FILE
+====================================== */
